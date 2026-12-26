@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 950 432" role="img">
+<title>Reforge 交互物评分曲线</title>
+<desc>侧前方 60 度与正前方两个候选物在不同距离下的分数对照。</desc>
+<rect width="950" height="432" fill="#111e29" rx="14"/>
+<g font-family="Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<text x="35" y="43" font-size="23" font-weight="700" fill="#edf5fa" text-anchor="start">交互优先级</text>
+<text x="174" y="42" font-size="15" font-weight="400" fill="#a5bfcd" text-anchor="start">距离权重 60%   /   朝向权重 40%</text>
+<text x="54" y="77" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">得分</text>
+<path d="M80.0,350.0 L608.0,350.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="355.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">0.0</text>
+<text x="80.0" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">0</text>
+<path d="M80.0,298.0 L608.0,298.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="303.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">0.2</text>
+<text x="185.6" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">20</text>
+<path d="M80.0,246.0 L608.0,246.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="251.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">0.4</text>
+<text x="291.2" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">40</text>
+<path d="M80.0,194.0 L608.0,194.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="199.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">0.6</text>
+<text x="396.8" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">60</text>
+<path d="M80.0,142.0 L608.0,142.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="147.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">0.8</text>
+<text x="502.4" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">80</text>
+<path d="M80.0,90.0 L608.0,90.0" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="60" y="95.0" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="end">1.0</text>
+<text x="608.0" y="375" font-size="13" font-weight="400" fill="#a5bfcd" text-anchor="middle">100</text>
+<path d="M80,350 L608,350" stroke="#618191" stroke-width="1" fill="none"/>
+<path d="M80,90 L80,350" stroke="#618191" stroke-width="1" fill="none"/>
+<text x="345" y="407" font-size="14" font-weight="400" fill="#a5bfcd" text-anchor="middle">候选命中点距离（厘米）</text>
+<path d="M80.0,90.0 L608.0,246.0" stroke="#64dec0" stroke-width="3.4" fill="none"/>
+<path d="M80.0,142.0 L608.0,298.0" stroke="#f3b971" stroke-width="3.4" fill="none"/>
+<path d="M291.2,204.4 L467.2,204.4" stroke="#edf5fa" stroke-width="1.8" fill="none" stroke-dasharray="5 4"/>
+<path d="M291.2,213.4 L291.2,350" stroke="#f3b971" stroke-width="1.2" fill="none" stroke-dasharray="4 6"/>
+<circle cx="291.2" cy="204.4" r="6.5" fill="#f3b971" stroke="#111e29" stroke-width="2.4"/>
+<path d="M467.2,213.4 L467.2,350" stroke="#64dec0" stroke-width="1.2" fill="none" stroke-dasharray="4 6"/>
+<circle cx="467.2" cy="204.4" r="6.5" fill="#64dec0" stroke="#111e29" stroke-width="2.4"/>
+<text x="282.2" y="230.4" font-size="17" font-weight="700" fill="#f3b971" text-anchor="end">A</text>
+<text x="473.2" y="188.4" font-size="17" font-weight="700" fill="#64dec0" text-anchor="start">B</text>
+<path d="M648,83 L648,355" stroke="#36505e" stroke-width="1" fill="none"/>
+<text x="689" y="111" font-size="18" font-weight="700" fill="#edf5fa" text-anchor="start">同分时的距离</text>
+<text x="689" y="151" font-size="16" font-weight="600" fill="#f3b971" text-anchor="start">A   侧前方 60°</text>
+<text x="689" y="187" font-size="28" font-weight="700" fill="#edf5fa" text-anchor="start">40 cm</text>
+<text x="689" y="242" font-size="16" font-weight="600" fill="#64dec0" text-anchor="start">B   正前方 0°</text>
+<text x="689" y="278" font-size="28" font-weight="700" fill="#edf5fa" text-anchor="start">73.3 cm</text>
+<path d="M689,307 L904,307" stroke="#2b414f" stroke-width="1" fill="none"/>
+<text x="689" y="343" font-size="16" font-weight="500" fill="#edf5fa" text-anchor="start">两者得分均为 0.56</text>
+</g></svg>

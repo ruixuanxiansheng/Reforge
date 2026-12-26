@@ -1,0 +1,25 @@
+# Public, reviewable source only. Do not commit the local asset library.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/Reforge.uproject
+!/Config/
+!/Config/DefaultEngine.ini
+!/Config/DefaultGame.ini
+!/Config/DefaultGameplayTags.ini
+!/Config/DefaultInput.ini
+!/Content/
+!/Content/.gitkeep
+!/Source/
+!/Source/**/
+!/Source/**/*.cpp
+!/Source/**/*.h
+!/Source/**/*.cs
+!/Docs/
+!/Docs/*.md
+!/Docs/*.csv
+!/Tools/
+!/Tools/*.py
+!/Docs/interaction.svg
